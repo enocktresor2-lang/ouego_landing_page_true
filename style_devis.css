@@ -1,0 +1,279 @@
+
+/* =========================================
+   OUEGO - FORMULAIRE DE DEMANDE DE DEVIS
+========================================= */
+
+/* Variables de la charte graphique */
+:root {
+    --bleu: #00539F;
+    --cyan: #00A7DE;
+    --orange: #FF6801;
+    --blanc: #FFFFFF;
+    --fond: #F4F7FA;
+    --texte: #263238;
+    --gris: #667085;
+    --bordure: #DCE3EA;
+}
+
+/* Réinitialisation */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--fond);
+    color: var(--texte);
+    line-height: 1.6;
+}
+
+/* Conteneur principal */
+.devis-container {
+    width: 92%;
+    max-width: 850px;
+    margin: 55px auto;
+    padding: 40px;
+    background: var(--blanc);
+    border-radius: 14px;
+    box-shadow: 0 8px 35px rgba(0, 50, 100, 0.08);
+}
+
+/* =========================================
+   EN-TÊTE ET LOGO
+========================================= */
+
+.devis-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.logo-link {
+    display: inline-block;
+    margin-bottom: 22px;
+}
+
+.logo-ouego {
+    display: block;
+    width: 210px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.header-content h1 {
+    color: var(--bleu);
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.header-content h1::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 4px;
+    margin: 12px auto 0;
+    background: var(--orange);
+    border-radius: 5px;
+}
+
+.header-content p {
+    max-width: 620px;
+    margin: 15px auto 0;
+    color: var(--gris);
+    font-size: 15px;
+}
+
+/* =========================================
+   SECTIONS DU FORMULAIRE
+========================================= */
+
+fieldset {
+    border: 1px solid var(--bordure);
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 28px;
+}
+
+legend {
+    padding: 0 12px;
+    color: var(--bleu);
+    font-size: 18px;
+    font-weight: 700;
+}
+
+/* Groupes de champs */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 21px;
+}
+
+.form-group:last-child {
+    margin-bottom: 0;
+}
+
+/* Libellés */
+.form-group label {
+    color: var(--texte);
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* Champs */
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid var(--bordure);
+    border-radius: 7px;
+    background: #FFFFFF;
+    color: var(--texte);
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+/* Placeholder */
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #A0AAB5;
+}
+
+/* Focus */
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--cyan);
+    box-shadow: 0 0 0 3px rgba(0, 167, 222, 0.12);
+}
+
+/* Zone de description */
+.form-group textarea {
+    min-height: 145px;
+    resize: vertical;
+}
+
+/* =========================================
+   BOUTONS
+========================================= */
+
+.form-actions {
+    display: flex;
+    gap: 14px;
+    margin-top: 30px;
+}
+
+.form-actions button {
+    padding: 14px 22px;
+    border: none;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* Bouton d'envoi */
+.form-actions button[type="submit"] {
+    flex: 2;
+    background: var(--bleu);
+    color: var(--blanc);
+}
+
+.form-actions button[type="submit"]:hover {
+    background: var(--cyan);
+    transform: translateY(-2px);
+}
+
+/* Bouton de réinitialisation */
+.form-actions button[type="reset"] {
+    flex: 1;
+    background: #EDF1F5;
+    color: var(--bleu);
+}
+
+.form-actions button[type="reset"]:hover {
+    background: #DDE7F0;
+}
+
+/* Mention obligatoire */
+.form-note {
+    margin-top: 18px;
+    color: var(--gris);
+    font-size: 12px;
+}
+
+/* =========================================
+   EFFETS VISUELS
+========================================= */
+
+/* Séparation décorative */
+fieldset {
+    position: relative;
+}
+
+/* Couleur des éléments sélectionnés */
+.form-group select {
+    cursor: pointer;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media screen and (max-width: 600px) {
+
+    .devis-container {
+        width: 94%;
+        margin: 25px auto;
+        padding: 25px 17px;
+        border-radius: 10px;
+    }
+
+    .logo-ouego {
+        width: 175px;
+    }
+
+    .header-content h1 {
+        font-size: 24px;
+    }
+
+    .header-content p {
+        font-size: 13px;
+    }
+
+    fieldset {
+        padding: 20px 14px;
+    }
+
+    legend {
+        font-size: 16px;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .form-actions button {
+        width: 100%;
+        flex: none;
+    }
+}
+/* Message affiché après l'envoi du devis */
+.message-succes {
+    background-color: #e6f5ec;
+    color: #176b3a;
+    border: 1px solid #a8d8b8;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+}

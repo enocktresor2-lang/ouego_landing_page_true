@@ -1,0 +1,1239 @@
+
+/* =====================================================
+   1. CONFIGURATION GENERALE
+   Définition des couleurs et des paramètres du site
+===================================================== */
+
+:root {
+    --bleu-ouego: #07549A;
+    --bleu-ciel-ouego: #00A9D6;
+    --orange-ouego: #FF4B0B;
+
+    --fond-section: #F3F6F9;
+    --blanc: #FFFFFF;
+    --texte-principal: #263746;
+    --texte-secondaire: #687987;
+
+    --ombre-legere: 0 8px 25px rgba(7, 84, 154, 0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 25px;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--texte-principal);
+    background: var(--blanc);
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+.conteneur {
+    width: 88%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* =====================================================
+   2. BARRE D'INFORMATIONS
+   Coordonnées et réseaux sociaux de l'entreprise
+===================================================== */
+
+.barre-informations {
+    background: var(--bleu-ouego);
+    color: var(--blanc);
+    padding: 10px 0;
+    font-size: 11px;
+}
+
+.contenu-informations {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.contenu-informations > a {
+    color: var(--blanc);
+}
+
+.reseaux-sociaux {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-left: auto;
+}
+
+.reseaux-sociaux a {
+    color: var(--blanc);
+    font-weight: 700;
+    transition: color 0.3s ease;
+}
+
+.reseaux-sociaux a:hover {
+    color: var(--orange-ouego);
+}
+
+
+/* =====================================================
+   3. SECTION ACCUEIL
+   Présentation de OUEGO et navigation principale
+===================================================== */
+
+.section-accueil {
+    min-height: 570px;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(7, 84, 154, 0.96) 0%,
+            rgba(7, 84, 154, 0.84) 50%,
+            rgba(7, 84, 154, 0.30) 100%
+        ),
+        url("SCANIA.jpg");
+
+    background-size: cover;
+    background-position: center;
+    color: var(--blanc);
+}
+
+
+/* Navigation principale */
+
+.navigation-principale {
+    min-height: 90px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.20);
+}
+
+
+/* Logo officiel dans la navigation */
+
+.logo-ouego img {
+    display: block;
+    width: 145px;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* Liens du menu */
+
+.liens-navigation {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+}
+
+.liens-navigation a {
+    color: var(--blanc);
+    font-size: 12px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.liens-navigation a:hover,
+.liens-navigation .lien-actif {
+    color: var(--orange-ouego);
+}
+
+
+/* Bouton de demande de devis */
+
+.bouton-demande-devis {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    background: var(--orange-ouego);
+    color: var(--blanc);
+
+    padding: 13px 20px;
+    border-radius: 30px;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    transition: 0.3s ease;
+}
+
+.bouton-demande-devis:hover {
+    background: #D93E10;
+    transform: translateY(-2px);
+}
+
+
+/* Contenu de présentation */
+
+.contenu-accueil {
+    min-height: 480px;
+
+    display: flex;
+    align-items: center;
+}
+
+.presentation-entreprise {
+    max-width: 650px;
+}
+
+.surtitre-accueil {
+    display: inline-block;
+    color: #FFD0BD;
+
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+
+    margin-bottom: 20px;
+}
+
+.presentation-entreprise h1 {
+    font-size: clamp(35px, 5vw, 55px);
+    line-height: 1.2;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.presentation-entreprise h1 span {
+    color: var(--orange-ouego);
+}
+
+.presentation-entreprise > p {
+    max-width: 520px;
+    color: #E4EDF5;
+
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+
+/* Boutons et contact de la section accueil */
+
+.actions-accueil {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+
+    margin-top: 30px;
+}
+
+.bouton-principal {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    background: var(--orange-ouego);
+    color: var(--blanc);
+
+    padding: 14px 21px;
+    border-radius: 30px;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    transition: 0.3s ease;
+}
+
+.bouton-principal:hover {
+    background: #D93E10;
+    transform: translateY(-2px);
+}
+
+.contact-telephone {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--blanc);
+}
+
+.icone-telephone {
+    width: 44px;
+    height: 44px;
+
+    display: grid;
+    place-items: center;
+
+    background: var(--orange-ouego);
+    border-radius: 50%;
+}
+
+.icone-telephone svg {
+    width: 19px;
+}
+
+.contact-telephone small,
+.contact-telephone strong {
+    display: block;
+}
+
+.contact-telephone small {
+    font-size: 10px;
+    color: #D8E5F0;
+    margin-bottom: 3px;
+}
+
+.contact-telephone strong {
+    font-size: 14px;
+}
+
+
+/* =====================================================
+   4. PRESENTATION DES DIFFERENTES SECTIONS
+   Titres, sous-titres et descriptions
+===================================================== */
+
+.entete-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 35px;
+
+    margin-bottom: 40px;
+}
+
+.surtitre-section {
+    display: inline-block;
+    color: var(--orange-ouego);
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+
+    margin-bottom: 12px;
+}
+
+.entete-section h2,
+.entete-commande h2 {
+    color: var(--bleu-ouego);
+
+    font-size: clamp(25px, 3vw, 34px);
+    line-height: 1.4;
+    font-weight: 700;
+}
+
+.entete-section > p {
+    max-width: 430px;
+    color: var(--texte-secondaire);
+
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+
+/* =====================================================
+   5. SECTION PRODUITS
+   Présentation des matériaux de construction
+===================================================== */
+
+.section-produits {
+    background: var(--fond-section);
+    padding: 85px 0;
+}
+
+.grille-produits {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+
+/* Carte individuelle de chaque produit */
+
+.carte-produit {
+    min-height: 285px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    padding: 28px;
+    border-radius: 15px;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.carte-produit:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--ombre-legere);
+}
+
+
+/* Couleurs des cartes produits */
+
+.carte-sable {
+    background: var(--blanc);
+    color: var(--bleu-ouego);
+}
+
+.carte-gravier {
+    background: var(--orange-ouego);
+    color: var(--blanc);
+}
+
+.carte-ciment {
+    background: var(--bleu-ouego);
+    color: var(--blanc);
+}
+
+
+/* Icônes des produits */
+
+.icone-produit {
+    width: 52px;
+    height: 52px;
+
+    display: grid;
+    place-items: center;
+
+    background: rgba(0, 169, 214, 0.12);
+    border-radius: 12px;
+}
+
+.icone-produit svg {
+    width: 26px;
+    height: 26px;
+    color: var(--bleu-ciel-ouego);
+}
+
+.carte-gravier .icone-produit,
+.carte-ciment .icone-produit {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.carte-gravier .icone-produit svg,
+.carte-ciment .icone-produit svg {
+    color: var(--blanc);
+}
+
+
+/* Textes des cartes produits */
+
+.informations-produit h3 {
+    font-size: 19px;
+    font-weight: 700;
+    margin: 18px 0 10px;
+    text-transform: uppercase;
+}
+
+.informations-produit p {
+    color: var(--texte-secondaire);
+    font-size: 11px;
+    line-height: 1.9;
+}
+
+.carte-gravier .informations-produit p,
+.carte-ciment .informations-produit p {
+    color: rgba(255, 255, 255, 0.88);
+}
+
+
+/* Liens de commande */
+
+.lien-commande {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    background: var(--bleu-ouego);
+    color: var(--blanc);
+
+    padding: 10px 17px;
+    border-radius: 25px;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    margin-top: 22px;
+    transition: 0.3s ease;
+}
+
+.lien-commande:hover {
+    background: var(--orange-ouego);
+}
+
+.carte-gravier .lien-commande,
+.carte-ciment .lien-commande {
+    background: var(--blanc);
+    color: var(--bleu-ouego);
+}
+
+.carte-gravier .lien-commande:hover,
+.carte-ciment .lien-commande:hover {
+    background: var(--bleu-ouego);
+    color: var(--blanc);
+}
+
+
+/* =====================================================
+   6. SECTION SERVICES
+   Présentation des prestations de OUEGO
+===================================================== */
+
+.section-services {
+    background: var(--blanc);
+    padding: 85px 0;
+}
+
+.grille-services {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+
+/* Carte de chaque service */
+
+.carte-service {
+    padding: 28px;
+
+    background: var(--blanc);
+    border: 1px solid #E5EBF0;
+    border-radius: 14px;
+
+    transition: 0.3s ease;
+}
+
+.carte-service:hover {
+    border-color: var(--orange-ouego);
+    transform: translateY(-4px);
+    box-shadow: var(--ombre-legere);
+}
+
+
+/* Icônes et textes des services */
+
+.icone-service {
+    width: 48px;
+    height: 48px;
+
+    display: grid;
+    place-items: center;
+
+    background: rgba(255, 75, 11, 0.10);
+    border-radius: 12px;
+
+    margin-bottom: 20px;
+}
+
+.icone-service svg {
+    width: 27px;
+    height: 27px;
+    color: var(--orange-ouego);
+}
+
+.carte-service h3 {
+    color: var(--bleu-ouego);
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.carte-service p {
+    color: var(--texte-secondaire);
+    font-size: 11px;
+    line-height: 1.9;
+}
+
+
+/* =====================================================
+   7. SECTION COMMANDE
+   Présentation des étapes à suivre pour commander
+===================================================== */
+
+.section-commande {
+    background: var(--fond-section);
+    padding: 85px 0;
+}
+
+.entete-commande {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 25px;
+
+    margin-bottom: 40px;
+}
+
+.entete-commande > div {
+    max-width: 600px;
+}
+
+.entete-commande p {
+    color: var(--texte-secondaire);
+    font-size: 12px;
+    line-height: 1.8;
+    margin-top: 12px;
+}
+
+
+/* Bouton de commande */
+
+.bouton-commande {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    background: var(--orange-ouego);
+    color: var(--blanc);
+
+    padding: 15px 23px;
+    border-radius: 30px;
+
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+
+    transition: 0.3s ease;
+}
+
+.bouton-commande:hover {
+    background: var(--bleu-ouego);
+    transform: translateY(-2px);
+}
+
+.bouton-commande svg {
+    width: 18px;
+}
+
+
+/* Conteneur des trois étapes */
+
+.etapes-commande {
+    position: relative;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+
+    padding: 45px 25px;
+
+    background: var(--blanc);
+    border: 1px solid #E7EDF2;
+    border-radius: 18px;
+}
+
+
+/* Ligne reliant les étapes */
+
+.ligne-progression {
+    position: absolute;
+    top: 82px;
+    left: 20%;
+    right: 20%;
+
+    border-top: 3px dashed #D6E0E9;
+}
+
+
+/* Présentation individuelle des étapes */
+
+.etape-commande {
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+    padding: 0 10px;
+}
+
+
+/* Icônes des étapes */
+
+.icone-etape {
+    position: relative;
+
+    width: 70px;
+    height: 70px;
+
+    display: grid;
+    place-items: center;
+
+    background: var(--fond-section);
+    border: 1px solid #E2EAF0;
+    border-radius: 20px;
+
+    margin-bottom: 25px;
+}
+
+.icone-etape svg {
+    width: 27px;
+    height: 27px;
+    color: var(--bleu-ciel-ouego);
+}
+
+.etape-active {
+    background: var(--orange-ouego);
+    border-color: var(--orange-ouego);
+}
+
+.etape-active svg {
+    color: var(--blanc);
+}
+
+
+/* Numéros des étapes */
+
+.numero-etape {
+    position: absolute;
+    top: -11px;
+    right: -11px;
+
+    width: 29px;
+    height: 29px;
+
+    display: grid;
+    place-items: center;
+
+    background: var(--bleu-ouego);
+    color: var(--blanc);
+
+    border: 3px solid var(--blanc);
+    border-radius: 50%;
+
+    font-size: 11px;
+    font-weight: 700;
+}
+
+
+/* Titres et descriptions des étapes */
+
+.etape-commande h3 {
+    color: var(--bleu-ouego);
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.etape-commande > p {
+    max-width: 270px;
+    color: var(--texte-secondaire);
+
+    font-size: 11px;
+    line-height: 1.8;
+
+    margin-bottom: 18px;
+}
+
+
+/* Bouton d'appel */
+
+.bouton-appel {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 10px 16px;
+
+    background: var(--fond-section);
+    color: var(--bleu-ouego);
+
+    border: 1px solid #DCE5ED;
+    border-radius: 25px;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    transition: 0.3s ease;
+}
+
+.bouton-appel:hover {
+    border-color: var(--orange-ouego);
+    color: var(--orange-ouego);
+}
+
+.bouton-appel svg {
+    width: 16px;
+    color: var(--orange-ouego);
+}
+
+
+/* Informations à communiquer lors de la commande */
+
+.details-commande {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    max-width: 280px;
+}
+
+.details-commande span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+
+    padding: 8px 11px;
+
+    background: var(--fond-section);
+    border: 1px solid #E3EAF0;
+    border-radius: 25px;
+
+    color: var(--bleu-ouego);
+    font-size: 10px;
+    font-weight: 500;
+}
+
+.details-commande svg {
+    width: 14px;
+    height: 14px;
+    color: var(--bleu-ciel-ouego);
+}
+
+
+/* Statuts de livraison */
+
+.informations-livraison {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.statut-confirme,
+.statut-livraison {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+
+    padding: 9px 12px;
+
+    background: var(--fond-section);
+    border: 1px solid #E3EAF0;
+    border-radius: 25px;
+
+    color: var(--bleu-ouego);
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.statut-confirme svg {
+    width: 15px;
+    height: 15px;
+    color: #229B62;
+}
+
+.point-orange {
+    width: 9px;
+    height: 9px;
+
+    background: var(--orange-ouego);
+    border-radius: 50%;
+}
+
+
+/* =====================================================
+   8. PIED DE PAGE
+   Coordonnées et liens complémentaires
+===================================================== */
+
+.pied-page {
+    background: var(--bleu-ouego);
+    color: var(--blanc);
+    padding: 40px 0 25px;
+}
+
+.conteneur-pied-page {
+    width: 88%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* Première ligne : logo et coordonnées */
+
+.entete-pied-page {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+
+    padding-bottom: 30px;
+}
+
+
+/* Logo dans le pied de page */
+
+.logo-pied-page img {
+    display: block;
+    width: 125px;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* Coordonnées de l'entreprise */
+
+.coordonnees-entreprise {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.coordonnees-entreprise a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    color: var(--blanc);
+    font-size: 11px;
+    font-weight: 500;
+
+    transition: color 0.3s ease;
+}
+
+.coordonnees-entreprise a:hover {
+    color: var(--orange-ouego);
+}
+
+.coordonnees-entreprise svg {
+    width: 16px;
+    height: 16px;
+    color: var(--orange-ouego);
+}
+
+
+/* Deuxième ligne : copyright et liens */
+
+.bas-pied-page {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+
+    padding-top: 20px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.bas-pied-page > p {
+    color: #D2E0EC;
+    font-size: 10px;
+}
+
+.liens-pied-page {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.liens-pied-page a {
+    color: #D8E3EB;
+    font-size: 10px;
+    transition: color 0.3s ease;
+}
+
+.liens-pied-page a:hover {
+    color: var(--orange-ouego);
+}
+
+
+/* =====================================================
+   9. ADAPTATION AUX TABLETTES
+   Ajustement des espaces et des éléments de navigation
+===================================================== */
+
+@media (max-width: 900px) {
+
+    .conteneur,
+    .conteneur-pied-page {
+        width: 92%;
+    }
+
+    .navigation-principale {
+        gap: 15px;
+    }
+
+    .logo-ouego img {
+        width: 115px;
+    }
+
+    .liens-navigation {
+        gap: 14px;
+    }
+
+    .liens-navigation a {
+        font-size: 11px;
+    }
+
+    .bouton-demande-devis {
+        padding: 11px 14px;
+        font-size: 10px;
+    }
+
+    .entete-section {
+        align-items: flex-start;
+    }
+
+    .grille-produits,
+    .grille-services {
+        gap: 15px;
+    }
+
+    .carte-produit,
+    .carte-service {
+        padding: 20px;
+    }
+
+    .etapes-commande {
+        padding: 40px 12px;
+    }
+
+    .etape-commande {
+        padding: 0 5px;
+    }
+
+    .etape-commande h3 {
+        font-size: 14px;
+    }
+
+    .etape-commande > p {
+        font-size: 10px;
+    }
+
+    .coordonnees-entreprise {
+        gap: 15px;
+    }
+
+}
+
+
+/* =====================================================
+   10. ADAPTATION AUX TELEPHONES
+   Organisation verticale pour les petits écrans
+===================================================== */
+
+@media (max-width: 650px) {
+
+    .conteneur,
+    .conteneur-pied-page {
+        width: 90%;
+    }
+
+
+    /* Barre d'informations */
+
+    .barre-informations {
+        padding: 12px 0;
+    }
+
+    .contenu-informations {
+        flex-wrap: wrap;
+        gap: 10px 15px;
+    }
+
+    .reseaux-sociaux {
+        width: 100%;
+        margin-left: 0;
+    }
+
+
+    /* Navigation principale */
+
+    .navigation-principale {
+        min-height: auto;
+        padding: 18px 0;
+
+        flex-wrap: wrap;
+    }
+
+    .logo-ouego img {
+        width: 110px;
+    }
+
+    .liens-navigation {
+        order: 3;
+        width: 100%;
+
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .liens-navigation a {
+        font-size: 10px;
+    }
+
+    .bouton-demande-devis {
+        font-size: 10px;
+        padding: 10px 13px;
+    }
+
+
+    /* Section accueil */
+
+    .section-accueil {
+        min-height: 570px;
+    }
+
+    .contenu-accueil {
+        min-height: 450px;
+        padding: 50px 0;
+    }
+
+    .presentation-entreprise h1 {
+        font-size: 36px;
+    }
+
+    .presentation-entreprise > p {
+        font-size: 12px;
+    }
+
+    .actions-accueil {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+
+    /* En-têtes des sections */
+
+    .entete-section {
+        flex-direction: column;
+        gap: 15px;
+        margin-bottom: 28px;
+    }
+
+    .entete-section h2,
+    .entete-commande h2 {
+        font-size: 26px;
+    }
+
+    .entete-section > p {
+        font-size: 11px;
+    }
+
+
+    /* Sections produits et services */
+
+    .section-produits,
+    .section-services,
+    .section-commande {
+        padding: 60px 0;
+    }
+
+    .grille-produits,
+    .grille-services {
+        grid-template-columns: 1fr;
+    }
+
+    .carte-produit {
+        min-height: 250px;
+    }
+
+
+    /* Processus de commande */
+
+    .entete-commande {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        margin-bottom: 30px;
+    }
+
+    .bouton-commande {
+        padding: 13px 18px;
+        font-size: 11px;
+    }
+
+    .etapes-commande {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 35px 15px;
+    }
+
+    /* La ligne devient verticale sur téléphone */
+
+    .ligne-progression {
+        top: 75px;
+        bottom: 75px;
+        left: 50%;
+        right: auto;
+
+        height: auto;
+
+        border-top: none;
+        border-left: 3px dashed #D6E0E9;
+
+        transform: translateX(-50%);
+    }
+
+    .etape-commande {
+        padding: 0 5px;
+    }
+
+    .icone-etape {
+        width: 65px;
+        height: 65px;
+    }
+
+    .etape-commande h3 {
+        font-size: 16px;
+    }
+
+    .etape-commande > p {
+        max-width: 280px;
+        font-size: 11px;
+    }
+
+
+    /* Pied de page */
+
+    .pied-page {
+        padding: 35px 0 20px;
+    }
+
+    .entete-pied-page,
+    .bas-pied-page {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .entete-pied-page {
+        gap: 25px;
+        padding-bottom: 25px;
+    }
+
+    .coordonnees-entreprise {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .bas-pied-page {
+        gap: 18px;
+    }
+
+    .liens-pied-page {
+        gap: 12px 18px;
+    }
+
+}
